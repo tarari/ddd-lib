@@ -1,14 +1,15 @@
 <?php
-namespace Application\BorrowBook;
+namespace App\Application\BorrowBook;
 
-use Domain\Loan\Loan;
-use Domain\Book\BookId;
-use Domain\Loan\LoanId;
-use Domain\User\UserId;
-use Domain\Book\BookRepository;
-use Domain\Loan\LoanRepository;
-use Domain\User\UserRepository;
-use Application\BorrowBook\BorrowBookCommand;
+
+use App\Domain\Loan\Loan;
+use App\Domain\Book\BookId;
+use App\Domain\Loan\LoanId;
+use App\Domain\User\UserId;
+use App\Domain\Book\BookRepository;
+use App\Domain\Loan\LoanRepository;
+use App\Domain\User\UserRepository;
+use App\Application\BorrowBook\BorrowBookCommand;
 
 
 final class BorrowBookHandler

@@ -1,9 +1,9 @@
 <?php
 
-namespace Application\ReturnBook;
+namespace App\Application\ReturnBook;
 
-use Domain\Book\BookId;
-use Domain\Book\BookRepository;
+use App\Domain\Book\BookId;
+use App\Domain\Book\BookRepository;
 
 final class ReturnBookHandler
 {
@@ -21,9 +21,7 @@ final class ReturnBookHandler
             throw new \RuntimeException('Book not found');
         }
 
-
         $book->return();
-
 
         $this->bookRepository->save($book);
     }

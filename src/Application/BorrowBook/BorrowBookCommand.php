@@ -1,6 +1,6 @@
 <?php
 
-namespace Application\BorrowBook;
+namespace App\Application\BorrowBook;
 
 final class BorrowBookCommand
 {

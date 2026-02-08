@@ -1,6 +1,6 @@
 <?php
 
-namespace Application\ReturnBook;
+namespace App\Application\ReturnBook;
 
 final class ReturnBookCommand
 {
